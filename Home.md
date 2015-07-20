@@ -9,4 +9,4 @@ It was always hard to tell what the algorithms were 'seeing' or 'thinking' when 
 We created this sub to put these images in. It also is fast becoming the place to discuss techniques/methods and try out totally new ideas, such as video
 
 # Can I contribute?
-Yes. Anybody can contribute to this project and in fact, I encourage you to. Please see the [readme](https://github.com/OverStruck/deep-dream-maker/blob/dev-1.0/README.md for more information.
+Yes. Anybody can contribute to this project and in fact, I encourage you to. Please see the [readme](https://github.com/OverStruck/deep-dream-maker/blob/dev-1.0/README.md) for more information.
