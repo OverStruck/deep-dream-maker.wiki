@@ -1,0 +1,1 @@
+DeepDream Maker is an open source project maintained by [Overstruck](https://github.com/Overstruck)
