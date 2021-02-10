@@ -1,5 +1,5 @@
 # What is Deep Dream Maker?
-Deep Dream Maker is a GUI application written in python which aims to make it easy to play around with Google's Deep Dream. This application "wraps" around Google's deep dream python code and allows you to run deep dream without needed to use a command line/terminal.
+DeepDream Maker is a "Docker" application written in Python & React which aims to make it easy to play around with Google's Deep Dream. This application "wraps" around Google's deep dream python code and allows you to run deep dream without needing to use a command-line/terminal.
 
 # What is Deep Dream?
 Taken from [/r/deepdream](https://www.reddit.com/r/deepdream/comments/3cawxb/what_are_deepdream_images_how_do_i_make_my_own/)
@@ -9,4 +9,4 @@ It was always hard to tell what the algorithms were 'seeing' or 'thinking' when 
 We created this sub to put these images in. It also is fast becoming the place to discuss techniques/methods and try out totally new ideas, such as video
 
 # Can I contribute?
-Yes. Anybody can contribute to this project and in fact, I encourage you to. Please see the [readme](https://github.com/OverStruck/deep-dream-maker/blob/dev-1.0/README.md) for more information.
+Yes. Anybody can contribute to this project and in fact, I encourage you to. Please see the [readme](https://github.com/OverStruck/deep-dream-maker/blob/dev-2.0/README.md) for more information.
